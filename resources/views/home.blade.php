@@ -8,7 +8,7 @@
 </head>
 <body class="min-h-screen bg-abyss-canvas text-abyss-text antialiased">
     <h1>Welcome to my {{ $projectName }} Project page.</h1>
-    <h2>Cloud Infrastructure Monitoring & Drift Detection</h2>
+    <h2>{{ $projectDescription }}</h2>
     <p>Main and single developer of the project is : {{ $devName }}</p>
 </body>
 </html>

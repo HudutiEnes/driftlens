@@ -16,3 +16,9 @@
     --color-abyss-muted: #7a9a9f;
     --color-abyss-accent: #2dd4bf;
 }
+
+@layer base {
+    body {
+        @apply min-h-screen bg-abyss-canvas font-sans text-abyss-text antialiased;
+    }
+}

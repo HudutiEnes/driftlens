@@ -105,7 +105,7 @@
                         <select id="type" name="type"
                             class="mt-1.5 block w-full rounded-lg border border-abyss-border bg-abyss-elevated px-3.5 py-2.5 text-sm text-abyss-text focus:border-abyss-accent focus:outline-none">
                             <option value="">Select type</option>
-                            @foreach ($types ?? ['virtual machine', 'database', 'storage'] as $type)
+                            @foreach ($types ?? ['vm', 'database', 'storage'] as $type)
                                 <option value="{{ $type }}" @selected(old('type') === $type)>
                                     {{ ucfirst($type) }}
                                 </option>
